@@ -1,0 +1,44 @@
+[
+  {
+    "nombre": "Rodolfo",
+    "intentos": 14,
+    "tiempo": 0,
+    "dificultad": "facil",
+    "fecha": "2025-12-16 13:04:13"
+  },
+  {
+    "nombre": "Nata",
+    "intentos": 16,
+    "tiempo": 0,
+    "dificultad": "facil",
+    "fecha": "2025-12-16 12:37:22"
+  },
+  {
+    "nombre": "6",
+    "intentos": 19,
+    "tiempo": 0,
+    "dificultad": "facil",
+    "fecha": "2025-12-16 13:17:51"
+  },
+  {
+    "nombre": "Euler",
+    "intentos": 20,
+    "tiempo": 0,
+    "dificultad": "facil",
+    "fecha": "2025-12-16 12:58:11"
+  },
+  {
+    "nombre": "k",
+    "intentos": 27,
+    "tiempo": 0,
+    "dificultad": "facil",
+    "fecha": "2025-12-16 13:24:20"
+  },
+  {
+    "nombre": "marco",
+    "intentos": 27,
+    "tiempo": 0,
+    "dificultad": "facil",
+    "fecha": "2025-12-16 14:05:49"
+  }
+]
